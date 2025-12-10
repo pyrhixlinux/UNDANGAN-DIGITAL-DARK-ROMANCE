@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Undangan Pernikahan — Alya & Rafa</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-gradient"></div>
+  <div class="bg-glow"></div>
+
+  <div class="floating-hearts">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="page-wrapper">
+    <header class="hero">
+      <p class="small-text fade-in">The Wedding of</p>
+      <h1 class="names">
+        <span class="name">Alya</span>
+        <span class="and">&amp;</span>
+        <span class="name">Rafa</span>
+      </h1>
+      <p class="tagline fade-in-delay">Two hearts, one story.</p>
+      <div class="hero-date fade-in-delay-2">
+        <span>Sabtu, 14 Februari 2026</span>
+        <span>Bandung, Indonesia</span>
+      </div>
+
+      <button class="btn-primary scroll-btn">
+        Buka Undangan
+      </button>
+    </header>
+
+    <main>
+      <!-- INVITATION -->
+      <section id="invitation" class="card section">
+        <p class="section-label">Undangan</p>
+        <h2 class="section-title">Assalamu’alaikum Warahmatullahi Wabarakatuh</h2>
+        <p class="section-text">
+          Dengan penuh rasa syukur, kami mengundang Bapak/Ibu/Saudara/i untuk hadir
+          dan memberikan doa restu pada acara pernikahan kami.
+        </p>
+
+        <div class="info-grid">
+          <div class="info-block">
+            <h3>Akad Nikah</h3>
+            <p>Sabtu, 14 Februari 2026</p>
+            <p>09.00 WIB – selesai</p>
+          </div>
+          <div class="info-block">
+            <h3>Resepsi</h3>
+            <p>Sabtu, 14 Februari 2026</p>
+            <p>11.00 – 15.00 WIB</p>
+          </div>
+          <div class="info-block">
+            <h3>Lokasi</h3>
+            <p>Gedung Graha Cinta</p>
+            <p>Jl. Romansa No. 14, Bandung</p>
+          </div>
+        </div>
+
+        <a href="https://maps.google.com" target="_blank" class="btn-ghost">Lihat Lokasi di Map</a>
+      </section>
+
+      <!-- COUNTDOWN -->
+      <section id="countdown-section" class="card section">
+        <p class="section-label">Countdown</p>
+        <h2 class="section-title">Menuju Hari Bahagia</h2>
+        <p class="section-text">Simpan tanggalnya. Kita tunggu kehadiran dan doa terbaik dari Anda.</p>
+
+        <div id="countdown" class="countdown">
+          <div class="time-box"><span class="number" id="days">00</span><span class="label">Hari</span></div>
+          <div class="time-box"><span class="number" id="hours">00</span><span class="label">Jam</span></div>
+          <div class="time-box"><span class="number" id="minutes">00</span><span class="label">Menit</span></div>
+          <div class="time-box"><span class="number" id="seconds">00</span><span class="label">Detik</span></div>
+        </div>
+      </section>
+
+      <!-- STORY -->
+      <section id="story" class="card section">
+        <p class="section-label">Cerita Kami</p>
+        <h2 class="section-title">Awal Mula Hingga Kini</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="dot"></div>
+            <div class="content">
+              <p class="timeline-date">2019</p>
+              <h3>Pertemuan Pertama</h3>
+              <p>Dari perkenalan sederhana, pelan-pelan berubah jadi tempat pulang satu sama lain.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="dot"></div>
+            <div class="content">
+              <p class="timeline-date">2023</p>
+              <h3>Lamaran</h3>
+              <p>Dengan niat baik dan restu orang tua, cerita ini dibawa ke tahap yang lebih serius.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="dot"></div>
+            <div class="content">
+              <p class="timeline-date">2026</p>
+              <h3>Hari Pernikahan</h3>
+              <p>Semoga menjadi awal perjalanan panjang yang diridhai dan diberkahi.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GUESTS / TURUT MENGUNDANG -->
+      <section id="guests" class="card section guests-section">
+        <p class="section-label">Turut Mengundang</p>
+        <h2 class="section-title">Tamu Kehormatan & Tokoh</h2>
+        <p class="section-text">Berikut beberapa tokoh yang turut kami undang. Terima kasih atas kehormatan dan doa beliau-beliau.</p>
+
+        <div class="guests-controls">
+          <button id="toggle-guests" class="btn-ghost">Tampilkan Semua</button>
+        </div>
+
+        <ul class="guest-list" id="guest-list" aria-hidden="true">
+          <!-- GANTI INI: setiap <li> adalah 1 entri. gampang tinggal replace semua. -->
+          <li class="guest-item">Bapak Walikota Bandung — Drs. Nama Walikota</li>
+          <li class="guest-item">Kepala Dinas Pendidikan Kota Bandung — Nama</li>
+          <li class="guest-item">Ketua RT 05 / RW 02 — Nama</li>
+          <li class="guest-item">Tokoh Masyarakat Kampung Geledug — Nama</li>
+          <li class="guest-item">Perwakilan Keluarga Besar Alya — Nama</li>
+          <li class="guest-item">Perwakilan Keluarga Besar Rafa — Nama</li>
+        </ul>
+      </section>
+
+      <!-- RSVP -->
+      <section id="rsvp" class="card section">
+        <p class="section-label">Konfirmasi Kehadiran</p>
+        <h2 class="section-title">RSVP</h2>
+        <p class="section-text">Beri tahu kami apakah Anda bisa hadir, supaya kami bisa menyiapkan yang terbaik.</p>
+
+        <form id="rsvp-form" class="rsvp-form">
+          <div class="form-group">
+            <label for="name">Nama</label>
+            <input type="text" id="name" placeholder="Tulis nama lengkap Anda" required />
+          </div>
+
+          <div class="form-group">
+            <label for="status">Kehadiran</label>
+            <select id="status" required>
+              <option value="">Pilih salah satu</option>
+              <option value="hadir">Insya Allah hadir</option>
+              <option value="tidak_hadir">Belum bisa hadir</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Ucapan / Doa</label>
+            <textarea id="message" rows="3" placeholder="Tulis ucapan atau doa untuk kedua mempelai"></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary full-width">Kirim RSVP</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Terima kasih atas doa dan kehadiran Anda.</p>
+      <p class="signature">Alya &amp; Rafa</p>
+    </footer>
+  </div>
+
+  <button class="music-toggle" aria-label="Toggle music">♫</button>
+
+  <audio id="bg-music" loop>
+    <!-- Ganti src dengan file musik kamu sendiri -->
+    <!-- <source src="music.mp3" type="audio/mpeg" /> -->
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
